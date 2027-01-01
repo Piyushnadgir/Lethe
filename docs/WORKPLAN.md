@@ -3,6 +3,7 @@
 **Gate status:**
 - Week 0 (preliminary metadata triage, 2026-12-21): **PROVISIONAL GO** — all 8 papers verified on arXiv, BEMULA (`2610.18052`) & MemLeak (`2606.29788`) code/data located; no paper found training a learned post-hoc lineage-recovery scorer with cost vs LLM-judge comparison. Full PDF reading (incl. `LinEra`, `SBU`, `LMLineage`) still pending.
 - Week 1 (harness & synthetic v0, 2026-12-21): **DONE** — 11 tests passing; dataset v0 generated locally (`data/synth_v0`); logged in `experiments/20261221-week1-synth-v0.md`.
+- Week 2 (probes & leakage judge, 2027-01-01): **DONE (offline heuristic judge)** — 20 tests passing; 80.0% probe leakage remains after `cascade` (37.3% non-literal alias); logged in `experiments/20270101-week2-leakage-baseline.md`. Live LLM judge run + 50-sample human spot-check labels pending.
 
 Rules: one experiment config per run, log every result in `experiments/`, commit small. Do not skip gates.
 

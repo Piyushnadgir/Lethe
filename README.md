@@ -39,7 +39,7 @@ forget(fact) ─▶ candidate retrieval (BM25 + embeddings over all memory tiers
 - [x] Core data model with recorded vs ground-truth lineage; residue metric; tests
 - [ ] Week 0: literature check and go/no-go (metadata verified, full PDF reads pending — `docs/LITERATURE.md`, `docs/WORKPLAN.md`)
 - [x] Memory harness and synthetic lineage generator (`src/lethe/harness/`, `src/lethe/synth/`, `docs/SCHEMA.md`)
-- [ ] Probe suite and leakage measurement; reproduce the gap
+- [x] Probe suite and leakage measurement; reproduce the gap (`src/lethe/probes/`, `src/lethe/judge/`, `src/lethe/eval/`; live LLM judge + human spot-check pending)
 - [ ] Baselines: substring, embedding threshold, LLM judge
 - [ ] Trained cross-encoder lineage scorer
 - [ ] Deletion planner and utility preservation
